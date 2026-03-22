@@ -1,0 +1,25 @@
+{
+  "name": "backeer/central-logger",
+  "description": "Backeer CentralLogger SDK for PHP",
+  "version": "2.0.0",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["logging", "monitoring", "backeer"],
+  "homepage": "https://github.com/backeer/central-logger-php",
+  "authors": [
+    { "name": "Backeer", "homepage": "https://backeer.com" }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Backeer\\CentralLogger\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "extra": {
+    "packagist": {
+      "token-env": "PACKAGIST_TOKEN_MAIN"
+    }
+  }
+}
